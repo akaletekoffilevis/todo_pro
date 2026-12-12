@@ -159,3 +159,6 @@ flutter build apk --release
 Projet réalisé par **L. Akalete** dans le cadre du programme **10000Codeurs** — Certification Flutter.
 
 Support : l.akalete20@gmail.com
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
